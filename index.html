@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>U1 W1 D3 CSS</title>
+    <style>
+        /* qui dentro segue la sintassi CSS */
+
+        /* definizione di regole per elementi GENERICI */
+        p {
+            color: palevioletred;
+            font-size: 20px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+        }
+
+        div p {
+            color: paleturquoise
+        }
+
+        /* definizione di classi GENERICHE */
+
+        p.lead {
+            font-size: 26px;
+            padding: 3rem;
+        }
+
+        .spacing {
+            padding: 1rem;
+        }
+
+        /* definizione di regole più SPECIFICHE  */
+
+        p#subtitle.lead {
+            color: purple
+        }
+
+        span.lead {
+            text-decoration: underline;
+        }
+
+        /* definizione di regole tramite ID già molto SPECIFICI */
+
+        #social-proof {
+            padding: 1rem;
+        }
+    </style>
+</head>
+
+<!-- Metodi per applicare i CSS nella pagina: -->
+<!-- 1) CSS IN LINEA (attributo style) -->
+<!-- 2) CSS INCORPORATO (dentro all'HTML) -->
+<!-- 3) CSS ESTERNO (file .css dedicato) -->
+
+<body>
+
+    <h1>Titolo della pagina</h1>
+    <h2>Titolo secondario</h2>
+    <p id="subtitle" class="lead">sottotitolo</p>
+    <div>
+        <p> Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fugiat modi similique, quae quam architecto illo
+            quia
+            cupiditate tempora earum itaque sapiente quisquam, at asperiores temporibus, dolor eveniet cum ipsum ipsa.
+        </p>
+        <p class="lead spacing">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem sapiente dignissimos
+            nam ut a,
+            est qui fugit
+            similique illo voluptatibus rerum minima id. Corporis, aliquam pariatur voluptates eligendi alias animi.
+        </p>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vero eius molestias, iure distinctio ea ab non hic
+            possimus! Laudantium velit vel facere quae ad. Nesciunt placeat cumque eum assumenda laboriosam!
+        </p>
+    </div>
+    <section id="social-proof" class="spacing">
+        <p> Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quia eos necessitatibus quos molestias ipsam,
+            asperiores error illo reprehenderit ex doloremque nihil corporis dicta voluptas porro sequi, accusantium,
+            obcaecati magni natus?
+        </p>
+    </section>
+    <div>
+        <p> Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fugiat modi similique, quae quam architecto illo
+            quia
+            cupiditate tempora earum itaque sapiente quisquam, at asperiores temporibus, dolor eveniet cum ipsum ipsa.
+        </p>
+    </div>
+    <section id="contatti">
+        <ul>
+            <li>elemento1</li>
+            <li>elemento2</li>
+            <li>elemento3</li>
+        </ul>
+        <p class="spacing">Lorem, ipsum dolor sit amet <span class="lead">consectetur adipisicing elit</span>. Ea
+            consectetur minus
+            exercitationem commodi, sequi
+            corrupti architecto soluta et sit facilis amet eum veniam. Dolorem, impedit neque. Quo repellendus adipisci
+            consequuntur!</p>
+    </section>
+</body>
+
+</html>
